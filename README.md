@@ -60,9 +60,16 @@
 
 <td align="center">
 <a href="https://github.com/Neuza-Nascimento/Python_Modules">
-<img src="https://github.com/danielleseragioli/42_duck_badges/blob/main/badges/python_modules_pin.png" width="120" height="120"/>
+<img src="https://github.com/danielleseragioli/42_duck_badges/blob/main/badges/a_maze_ing_pin_bonus.png" width="120" height="120"/>
 </a><br/>
 <p>modules_python</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/Neuza-Nascimento/A_Maze_ing">
+<img src="https://github.com/danielleseragioli/42_duck_badges/blob/main/badges/python_modules_pin.png" width="120" height="120"/>
+</a><br/>
+<p>A_Maze_Ing</p>
 </td>
 
 </tr>
