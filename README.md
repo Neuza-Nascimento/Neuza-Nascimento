@@ -72,6 +72,13 @@
 <p>A_Maze_Ing</p>
 </td>
 
+<td align="center">
+<a href="https://github.com/Neuza-Nascimento/Codexion">
+<img src="https://github.com/danielleseragioli/42_duck_badges/blob/main/badges/codexion_pin.png" width="120" height="120"/>
+</a><br/>
+<p>Codexion</p>
+</td>
+
 </tr>
 </table>
 
